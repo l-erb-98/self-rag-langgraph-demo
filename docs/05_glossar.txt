@@ -1,0 +1,10 @@
+Covena - Glossar
+
+Rahmenvertrag: zentraler Vertrag, dem mehrere Mitglieder beitreten koennen.
+Beitritt: der Vorgang, mit dem ein Mitglied Vertragspartei eines Rahmenvertrags wird.
+Beitrittsvereinbarung: die formale Erklaerung des Beitritts.
+Vertragspartei: ein Mitglied, das einem Vertrag beigetreten ist.
+Laufzeit: der Zeitraum, fuer den ein Vertrag gueltig ist.
+Widerrufsfrist: Zeitraum, in dem ein Beitritt zurueckgenommen werden kann.
+Kuendigungsfrist: Frist, die bei einer Kuendigung einzuhalten ist.
+Konditionsstaffel: die rabattbestimmende Mitgliederzahl eines Rahmenvertrags.

@@ -1,0 +1,6 @@
+Covena - Kuendigung & Laufzeiten
+
+Rahmenvertraege haben eine Grundlaufzeit von 12 Monaten und verlaengern sich automatisch um jeweils weitere 12 Monate, sofern nicht gekuendigt wird.
+Die Kuendigungsfrist betraegt 3 Monate zum Ende der jeweiligen Laufzeit.
+Eine Kuendigung muss in Textform ueber das Portal eingereicht werden.
+Ein Austritt aus einem Rahmenvertrag beendet ausschliesslich die Beitrittsvereinbarung des kuendigenden Mitglieds, nicht den Rahmenvertrag selbst.

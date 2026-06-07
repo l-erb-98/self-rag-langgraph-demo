@@ -1,0 +1,8 @@
+Covena - Uebersicht & Vertragsarten
+
+Covena ist ein B2B-Portal zur Verwaltung von Rahmenvertraegen.
+Mitgliedsunternehmen koennen bestehenden Rahmenvertraegen beitreten, um verguenstigte Konditionen zu erhalten.
+Es werden drei Vertragsarten unterschieden:
+- Rahmenvertrag: ein zentraler Vertrag, dem mehrere Mitglieder beitreten koennen.
+- Einzelvertrag: ein individuell zwischen Covena und einem einzelnen Mitglied geschlossener Vertrag.
+- Beitrittsvereinbarung: die formale Erklaerung, mit der ein Mitglied einem Rahmenvertrag beitritt.

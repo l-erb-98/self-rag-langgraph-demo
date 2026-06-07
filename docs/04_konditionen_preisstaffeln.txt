@@ -1,0 +1,8 @@
+Covena - Konditionen & Preisstaffeln
+
+Die Konditionen eines Rahmenvertrags richten sich nach der Zahl der beigetretenen Mitglieder.
+Bis 10 Mitglieder gilt die Basisstaffel.
+Ab 11 bis 50 Mitgliedern gilt ein Rabatt von 8 Prozent.
+Ab 51 Mitgliedern gilt ein Rabatt von 15 Prozent.
+Die Staffel wird zu Beginn jedes Quartals neu bestimmt.
+Bereits beigetretene Mitglieder profitieren automatisch von einer guenstigeren Staffel, sobald die naechsthoehere Schwelle erreicht ist.
