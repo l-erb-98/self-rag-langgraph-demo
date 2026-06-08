@@ -12,3 +12,7 @@ wheels/
 
 # db files
 *.sqlite
+*.db
+
+#langgraph
+.langgraph_api/
